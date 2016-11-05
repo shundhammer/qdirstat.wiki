@@ -1,0 +1,2 @@
+# WinDirStat Screenshots
+
