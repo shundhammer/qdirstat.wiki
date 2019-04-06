@@ -93,6 +93,8 @@ QDirStat becomes a little faster with the `-s` (`--slow-updates`) command line o
 | Show tree total size                     | +            | +               | +            | +          | +        | +   |
 | Show subtree size                       | +            | +               | +            | +          | +        | +   |
 | Show size of individual files        | +            | +               |                | +          | +        | +   |
+| Stop at mounted filesystems       | +            | +               | +            | +           |           | +   |
+| Exclude rules                               | +            | +               |               | +           |           | +   |
 | Show treemap                             | +            | +               |               |              |           |      |
 | Show some other graph              |               |                  | +            | +           |           |      |
 | Delete a file                                 | +            | +               |               | +           | +        |      |
@@ -101,6 +103,7 @@ QDirStat becomes a little faster with the `-s` (`--slow-updates`) command line o
 | Custom cleanup actions              | +            | +               |               |              |           |      |
 | File type view                              | +            |                   |               |              |           |      |
 | File size histogram view              | +            |                   |               |              |           |      |
+| Package manager support          | +            |                   |               |              |           |      |
 
 
 ## Quirks and Oddities
