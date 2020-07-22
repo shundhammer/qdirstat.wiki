@@ -1,8 +1,9 @@
 # Developing QDirStat on MacOS X
 
-This is the collecting place for porting QDirStat to the MacOS X platform.
+This is the collecting place for porting QDirStat to the MacOS X platform.  **Please feel free to add entries and comments** - this is a tool to foster a community effort.
 
 See also https://github.com/shundhammer/qdirstat/issues/141
+
 
 ## Table of Contents
   * [Hacker Log - 2020/07/22](#hacker-log---2020-07-22----greg-fenton--https---githubcom-gregfenton-)
