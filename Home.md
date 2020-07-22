@@ -11,4 +11,4 @@ See main documentation at
 
 ## Developing QDirStat on MacOS X
 
-[QDirStat MacOS X Dev Hub](MacOS-Dev)
+[QDirStat MacOS X Dev Hub](QDirStat-MacOS-Dev)
