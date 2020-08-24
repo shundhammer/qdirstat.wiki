@@ -16,4 +16,5 @@
 Those persons will be notified by e-mail when a new QDirStat is released.
 
 If you are a maintainer for an OS distro, and you are not yet listed here, please notify me:
+
 Stefan Hundhammer <Stefan.Hundhammer@gmx.de>
