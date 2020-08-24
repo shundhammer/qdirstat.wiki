@@ -1,6 +1,5 @@
 # Maintainers of QDirStat in OS Distributions
 
-|-------------------------------------------------|--------------------|
 | Maintainer                                      | Distro             |
 |-------------------------------------------------|--------------------|
 | Patrick Matthäi <pmatthaei@debian.org>          | Debian, Ubuntu     |
@@ -13,4 +12,8 @@
 | lemmi@nerd2nerd.org                             | Void Linux         |
 | gnidorah@yandex.com                             | NixOS              |
 | demm@kaosx.us                                   | KaOS               |
-|-------------------------------------------------|--------------------|
+
+Those persons will be notified by e-mail when a new QDirStat is released.
+
+If you are a maintainer for an OS distro, and you are not yet listed here, please notify me:
+Stefan Hundhammer <Stefan.Hundhammer@gmx.de>
