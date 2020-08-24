@@ -1,16 +1,16 @@
 # Maintainers of QDirStat in OS Distributions
 
-| Maintainer  | Distro |
+|-------------------------------------------------|--------------------|
+| Maintainer                                      | Distro             |
 |-------------------------------------------------|--------------------|
 | Patrick Matthäi <pmatthaei@debian.org>          | Debian, Ubuntu     |
-| Conrad Kostecki <conikost@gentoo.org>           | Gentoo             |
-| Robert-André Mauchin <zebob.m@gmail.com>        | Fedora             |
 | Stefan Hundhammer <Stefan.Hundhammer@gmx.de>    | SUSE               |
+| Robert-André Mauchin <zebob.m@gmail.com>        | Fedora             |
+| Conrad Kostecki <conikost@gentoo.org>           | Gentoo             |
 | Kevin Bowling <kbowling@freebsd.org>            | FreeBSD            |
-| rsadowski@openbsd.org                           | OpenBSD            |
-- gnidorah@yandex.com
-- pkgsrc-users@netbsd.org
-- algent@protonmail.com
-- lemmi@nerd2nerd.org
-
-- demm@kaosx.us
+| Rafael Sadowski <rsadowski@openbsd.org>         | OpenBSD, NetBSD    |
+| Algent Albrahimi <algent@protonmail.com>        | Solus              |
+| lemmi@nerd2nerd.org                             | Void Linux         |
+| gnidorah@yandex.com                             | NixOS              |
+| demm@kaosx.us                                   | KaOS               |
+|-------------------------------------------------|--------------------|
