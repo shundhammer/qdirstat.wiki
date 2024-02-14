@@ -5,7 +5,7 @@ This is the collecting place for porting QDirStat to the MacOS X platform.  **Pl
 See also https://github.com/shundhammer/qdirstat/issues/141
 
 
-## Binaries and Build Instructions by Jesus Herrera
+## 2024-02-14: Binaries and Build Instructions by Jesus Herrera
 
 - [Binaries](https://github.com/jesusha123/qdirstat-macos)
 - [Build instructions](https://github.com/jesusha123/qdirstat-macos/blob/main/BUILD.md)
