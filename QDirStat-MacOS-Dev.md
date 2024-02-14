@@ -5,9 +5,11 @@ This is the collecting place for porting QDirStat to the MacOS X platform.  **Pl
 See also https://github.com/shundhammer/qdirstat/issues/141
 
 
-## Table of Contents
-  * [Hacker Log - 2020/07/22](#hacker-log---2020-07-22----greg-fenton--https---githubcom-gregfenton-)
-    + [ISSUES TO BETTER UNDERSTAND OR FIX](#issues-to-better-understand-or-fix)
+## Binaries and Build Instructions by Jesus Herrera
+
+- [Binaries](https://github.com/jesusha123/qdirstat-macos)
+- [Build instructions](https://github.com/jesusha123/qdirstat-macos/blob/main/BUILD.md)
+
 
 ## Hacker Log - 2020/07/22 - [Greg Fenton](https://github.com/gregfenton)
 
